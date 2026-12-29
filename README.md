@@ -1,1 +1,0 @@
-# parasjatana.github.io
